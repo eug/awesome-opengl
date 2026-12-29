@@ -73,6 +73,7 @@ A curated list of awesome OpenGL libraries, debuggers and resources.
 
 * [assimp](https://github.com/assimp/assimp) - Portable library to import 3D models in a uniform manner.
 * [Bullet](http://bulletphysics.org/wordpress) - It provides state of the art collision detection, soft body and rigid body dynamics.
+* [Conqueror's Engine](https://github.com/conquerorsengine/conqueror) - A 2D and 3D game engine with an editor. The renderer is written against OpenGL 4.5, with Vulkan, Direct3D and Metal backends. [MPL-2.0](https://www.mozilla.org/en-US/MPL/2.0/) [website](https://conquerorsengine.com)
 * [fltk](https://www.fltk.org/) - C++ Toolkit to generate UI widgets portably. [LGPLv2](https://www.fltk.org/COPYING.php)
 * [freeGLUT](http://freeglut.sourceforge.net) - Mature library that allows to create/manage windows containing OpenGL contexts.
 * [GLFW](http://www.glfw.org) - Modern library for creating/interact windows with OpenGL contexts.
